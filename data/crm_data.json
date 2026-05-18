@@ -1,0 +1,34 @@
+{
+  "rep": {
+    "id": "rep_001",
+    "name": "Alex Johnson",
+    "email": "alex.johnson@salesco.com",
+    "role": "Account Executive",
+    "quota": 500000,
+    "quota_attained": 287000
+  },
+  "contacts": [
+    {"id":"con_001","name":"Sarah Reynolds","title":"VP of Operations","company":"Acme Corp","email":"sarah.reynolds@acmecorp.com","phone":"+1 (415) 555-0182","last_contacted":"2025-05-12"},
+    {"id":"con_002","name":"Mike Kaplan","title":"CTO","company":"TechFlow Inc","email":"mike.kaplan@techflow.io","phone":"+1 (628) 555-0247","last_contacted":"2025-05-16"},
+    {"id":"con_003","name":"Lisa Pham","title":"Director of Procurement","company":"GlobalRetail","email":"l.pham@globalretail.com","phone":"+1 (312) 555-0391","last_contacted":"2025-05-14"},
+    {"id":"con_004","name":"David Torres","title":"CEO","company":"BrightStar Solutions","email":"dtorres@brightstar.co","phone":"+1 (512) 555-0118","last_contacted":"2025-05-15"},
+    {"id":"con_005","name":"Jennifer Wu","title":"Head of Finance","company":"NovaTech Systems","email":"j.wu@novatech.com","phone":"+1 (650) 555-0774","last_contacted":"2025-05-10"}
+  ],
+  "opportunities": [
+    {"id":"opp_001","name":"Acme Corp - Enterprise CRM","contact_id":"con_001","company":"Acme Corp","stage":"Negotiation","amount":95000,"close_date":"2025-06-02","probability":80,"days_in_stage":12,"last_activity_date":"2025-05-12","days_since_activity":5,"signals":["contract_sent","no_response","competitor_mentioned"],"notes":"Contract sent on May 12. Sarah mentioned they are evaluating a competitor. Timeline may be at risk."},
+    {"id":"opp_002","name":"TechFlow Inc - Growth Plan","contact_id":"con_002","company":"TechFlow Inc","stage":"Demo","amount":85000,"close_date":"2025-06-20","probability":55,"days_in_stage":6,"last_activity_date":"2025-05-16","days_since_activity":1,"signals":["expansion_interest","meeting_scheduled"],"notes":"Mike asked about adding more seats. Demo scheduled for today 2pm. High engagement."},
+    {"id":"opp_003","name":"GlobalRetail - Platform License","contact_id":"con_003","company":"GlobalRetail","stage":"Proposal","amount":120000,"close_date":"2025-06-30","probability":40,"days_in_stage":9,"last_activity_date":"2025-05-14","days_since_activity":3,"signals":["waiting_on_proposal","budget_confirmed"],"notes":"Lisa confirmed budget is approved. Waiting on our proposal. Need to send ASAP."},
+    {"id":"opp_004","name":"BrightStar - Starter Package","contact_id":"con_004","company":"BrightStar Solutions","stage":"Discovery","amount":42000,"close_date":"2025-07-15","probability":25,"days_in_stage":3,"last_activity_date":"2025-05-15","days_since_activity":2,"signals":["discovery_call_done"],"notes":"Good discovery call. David is interested but needs to loop in his board. Early stage."},
+    {"id":"opp_005","name":"NovaTech - Analytics Add-on","contact_id":"con_005","company":"NovaTech Systems","stage":"Qualification","amount":28000,"close_date":"2025-07-30","probability":20,"days_in_stage":7,"last_activity_date":"2025-05-10","days_since_activity":7,"signals":["gone_quiet"],"notes":"Jennifer has not responded to last two follow-ups. May have gone cold."}
+  ],
+  "tasks": [
+    {"id":"task_001","title":"Follow up with Acme Corp — contract sent 3 days ago","opportunity_id":"opp_001","contact_id":"con_001","due_date":"2025-05-15","priority":"high","status":"overdue","type":"follow_up","notes":"Contract has been out for 5 days. Sarah's email signals timeline concern."},
+    {"id":"task_002","title":"Prepare demo for TechFlow Inc — meeting at 2pm","opportunity_id":"opp_002","contact_id":"con_002","due_date":"2025-05-17","priority":"high","status":"pending","type":"meeting_prep","notes":"Tailor demo to show seat expansion workflow. Mike is technical, go deep on APIs."},
+    {"id":"task_003","title":"Send pricing proposal to GlobalRetail","opportunity_id":"opp_003","contact_id":"con_003","due_date":"2025-05-17","priority":"high","status":"pending","type":"proposal","notes":"Lisa is waiting. Budget confirmed at $120K. Send enterprise tier proposal."},
+    {"id":"task_004","title":"Log call notes from Friday with BrightStar","opportunity_id":"opp_004","contact_id":"con_004","due_date":"2025-05-17","priority":"low","status":"completed","type":"admin","notes":"Completed."},
+    {"id":"task_005","title":"Re-engage NovaTech — no response in 7 days","opportunity_id":"opp_005","contact_id":"con_005","due_date":"2025-05-17","priority":"medium","status":"pending","type":"follow_up","notes":"Try a different channel — connect on LinkedIn or call directly."},
+    {"id":"task_006","title":"Update forecast in CRM for Q2 pipeline","opportunity_id":null,"contact_id":null,"due_date":"2025-05-17","priority":"medium","status":"pending","type":"admin","notes":"Manager review on Monday. Ensure all close dates and probabilities are current."},
+    {"id":"task_007","title":"Send BrightStar follow-up with ROI summary","opportunity_id":"opp_004","contact_id":"con_004","due_date":"2025-05-17","priority":"medium","status":"pending","type":"follow_up","notes":"David mentioned ROI was key concern. Send 1-pager with customer success metrics."},
+    {"id":"task_008","title":"Review and respond to TechFlow expansion email","opportunity_id":"opp_002","contact_id":"con_002","due_date":"2025-05-17","priority":"medium","status":"pending","type":"email","notes":"Mike asked about adding 3 more seats. Draft a response with upgraded pricing options."}
+  ]
+}
